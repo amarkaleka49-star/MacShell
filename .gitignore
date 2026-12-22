@@ -1,0 +1,5 @@
+*.log
+*.state
+*.exe
+.DS_Store
+Thumbs.db
